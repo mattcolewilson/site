@@ -44,57 +44,10 @@ cursor:move;
 
 </style>
 
-<script type="text/javascript">
-  
-  var dragobject={
-  z: 0, x: 0, y: 0, offsetx : null, offsety : null, targetobj : null, dragapproved : 0,
-  initialize:function(){
-  document.onmousedown=this.drag
-  document.onmouseup=function(){this.dragapproved=0}
-  },
-  drag:function(e){
-  var evtobj=window.event? window.event : e
-  this.targetobj=window.event? event.srcElement : e.target
-  if (this.targetobj.className=="drag"){
-  this.dragapproved=1
-  if (isNaN(parseInt(this.targetobj.style.left))){this.targetobj.style.left=0}
-  if (isNaN(parseInt(this.targetobj.style.top))){this.targetobj.style.top=0}
-  this.offsetx=parseInt(this.targetobj.style.left)
-  this.offsety=parseInt(this.targetobj.style.top)
-  this.x=evtobj.clientX
-  this.y=evtobj.clientY
-  if (evtobj.preventDefault)
-  evtobj.preventDefault()
-  document.onmousemove=dragobject.moveit
-  }
-  },
-  moveit:function(e){
-  var evtobj=window.event? window.event : e
-  if (this.dragapproved==1){
-  this.targetobj.style.left=this.offsetx+evtobj.clientX-this.x+"px"
-  this.targetobj.style.top=this.offsety+evtobj.clientY-this.y+"px"
-  return false
-  }
-  }
-  }
-  
-  dragobject.initialize()
-
-</script>
-
-
 </head>
 
 <body>
 
-<div style="right: 60px; bottom: 64px; position:fixed;"><img class="drag" style="width:560px; rotate:1deg;" src="images/mw.jpg"></div>
-
-<div style="right: 500px; bottom: 120px; position:fixed;"><img class="drag" style="width:180px; rotate:-3deg;" src="images/globe.png"></div>
-
-<div style="right: 80px; bottom: 340px; position:fixed;"><img class="drag" style="width:110px; rotate:4deg;" src="images/rated-m.png"></div>
-    
-<div style="right: 195px; bottom: 190px; position:fixed;"><img class="drag" style="width:185px" src="images/smiley.png"></div>
-    
 <columns>
 <article>
 <p><b><a href="index.html" style="text-decoration:none">mattcolewilson.com</a></b> <span class="blink">→ a real human being</span></p>
@@ -108,76 +61,33 @@ cursor:move;
 
 <hr>
 
-<h1>About</h1>
+<columns>
+<article>
+<p style="font-size: xxx-large; line-height: 100%; opacity: 0.6;">Matt Cole Wilson is a graphic designer based in the Kansas City area. Currently open for small freelance and pro-bono projects.</p>
 
-<img class="headshot" src="images/mw.jpg">
+<p><b>About this Website:</b> This is sort of half graphic design portfolio and half personal website. It was coded by hand using (mostly) HTML and CSS. It doesn't contain any tracking code or collect any information about you. No cookies, no analytics, no harvesting of data. And I think that's neat! It's also designed to load fast and take up (relatively) little bandwidth and space. Thanks for visiting. Have an 88x31 button:</p>
 
-<p>Matt Cole Wilson (he/him)<br>
-<a href="https://www.linkedin.com/in/mattcolewilson" target="_blank">Graphic designer based in Kansas City</a>.<br>
-Occasional freelance / pro bono for cool projects.</p>
+<img class="button" src="images/mcw-button.gif">
+
+<p><b>Contact:</b> mattcolewilson [at] gmail.com</p>
 
 <p><b>Likes:</b> Video games, horror fiction, the small web<br>
 <b>Dislikes:</b> Fascists, generative AI, cold weather</p>
 
-<p><img class="sig" src="sigs/nin.gif"><br>
-<img class="sig" src="sigs/ds.gif"><br>
-<img class="sig" src="sigs/ws.gif"><br>
-<img class="sig" src="sigs/re.gif"><br>
-<img class="sig" src="sigs/tr.gif"><br>
-</p>
+</article>
 
-<h1>Contact Info</h1>
-<p>mattcolewilson [at] gmail.com<br>
-Discord: malyzar<br></p>
+<article>
+<img src="images/mw.jpg" style="border-radius:0;">
+</article>
 
-<h1>Favorite Designers</h1>
-<p><a href="https://www.draplin.com/" target="_blank">Aaron Draplin</a><br>
-<a href="https://elmore.design/" target="_blank">Andrew Elmore</a><br>
-<a href="https://baotnguyen.com/" target="_blank">Bao T. Nguyen</a><br>
-<a href="https://coryschmitz.com/" target="_blank">Cory Schmitz</a><br>
-<a href="https://www.froyotam.info/" target="_blank">Froyo Tam</a><br>
-<a href="https://jackapedia.design/" target="_blank">Jack Grimes</a><br>
-<a href="https://phearhead.com/" target="_blank">Josh Lanphear</a><br>
-<a href="https://natking.design/" target="_blank">Nat King</a><br>
-<a href="https://stephdavidson.com/" target="_blank">Steph Davidson</a><br>
-<a href="https://www.vacaliebres.com/#" target="_blank">Vacaliebres</a><br>
-</p>
+</columns>
 
-<h1>Equipment Specs</h1>
-<p>
-2026 MacBook Air 13” / 16GB [M5]<br>
-Motorola Razr 2023 / 8GB<br>
-JVC Flat Headphones<br>
-Lofi One Cassette Player<br>
-Casio G-Shock DW5600BB-1<br>
-Casio F91W-1<br>
-Field Notes Memo Book<br>
-Lochby Pocket Journal Cover<br>
-Pilot G-2 07 Pen<br>
-</p>
+<hr>
 
+<columns>
 
-<h1>Other Stuff</h1>
-<p><a href="https://forum.fami.club/" target="_blank">Famiclub</a><br>
-A forum for video games and graphic design.</p>
- 
-<p><a href="https://malyzar.itch.io/skate" target="_blank">Skeleton with a Skateboard</a><br>
-A small skateboarding game made in GB Studio.</p>
- 
-<p><a href="https://psxui.tumblr.com/" target="_blank">PSXUI on Tumblr</a><br>
-Showcasing the UI design of PlayStation 1 games.</p>
-
-<p><a href="https://discheaven.tumblr.com/" target="_blank">DiscHeaven on Tumblr</a><br>
-Showcasing the artwork of compact discs, disc-based games, DVDs, and more.</p>
-
-<p><a href="https://store.steampowered.com/curator/42604691-PlayStation-2-Games/" target="_blank">PS2 Games on Steam</a><br>
-Curating PS2 games that are available on Steam.</p>
-
-<p><a href="music.html">Various Music Projects</a><br>
-I sometimes release little music projects. You can browse them here.<br></p>
-
-
-<h1>Elsewhere</h1>
+<article>
+<h1>Find Me Elsewhere</h1>
 <p>
 <a href="https://bsky.app/profile/mattcolewilson.com" target="_blank">Bluesky</a><br>
 <a href="https://web.archive.org/web/20250106192608/https://cohost.org/mattcolewilson" target="_blank">Cohost</a> (RIP)<br>
@@ -191,14 +101,62 @@ I sometimes release little music projects. You can browse them here.<br></p>
 <a href="https://status.cafe/users/matt" target="_blank">Status.Cafe</a> (Inactive)<br>
 <a href="https://www.linkedin.com/in/mattcolewilson" target="_blank">LinkedIn</a><br>
 </p>
+</article>
 
-<h1>About this Website</h1>
+<article>
+<h1>Favorite Designers</h1>
+<p><a href="https://www.draplin.com/" target="_blank">Aaron Draplin</a><br>
+<a href="https://elmore.design/" target="_blank">Andrew Elmore</a><br>
+<a href="https://www.behance.net/bao?locale=en_US" target="_blank">Bao T. Nguyen</a><br>
+<a href="https://benwfisher.work/" target="_blank">Ben Fisher</a><br>
+<a href="https://coryschmitz.com/" target="_blank">Cory Schmitz</a><br>
+<a href="https://www.froyotam.info/" target="_blank">Froyo Tam</a><br>
+<a href="https://jackapedia.design/" target="_blank">Jack Grimes</a><br>
+<a href="https://phearhead.com/" target="_blank">Josh Lanphear</a><br>
+<a href="https://laurengallagher.co/" target="_blank">Lauren Gallagher</a><br>
+<a href="https://natking.design/" target="_blank">Nat King</a><br>
+<a href="https://stephdavidson.com/" target="_blank">Steph Davidson</a><br>
+<a href="https://www.vacaliebres.com/#" target="_blank">Vacaliebres</a><br>
+</p>
+</article>
 
-<p>This is sort of half graphic design portfolio and half personal website. It was coded by hand using (mostly) HTML and CSS. It doesn't contain any tracking code or collect any information about you. No cookies, no analytics, no harvesting of data. It's also designed to load fast and take up (relatively) little bandwidth and space. These are things that I think are valuable, so I thought I'd point them out. Thanks for visiting!</p>
+</columns>
 
-<p>Here's an 88x31 button, if you'd like to add this site to your links page:</p>
+<hr>
 
-<p><img class="button" src="images/mcw-button.gif"><br><br></p>
+<columns>
+
+<article>
+<h1>Other Stuff</h1>
+<p><a href="https://forum.fami.club/" target="_blank">Famiclub</a>: A forum for video games and graphic design.</p>
+ 
+<p><a href="https://malyzar.itch.io/skate" target="_blank">Skeleton with a Skateboard</a>: A small skateboarding game made in GB Studio.</p>
+ 
+<p><a href="https://psxui.tumblr.com/" target="_blank">PSXUI on Tumblr</a>: Showcasing the UI design of PlayStation 1 games.</p>
+
+<p><a href="https://discheaven.tumblr.com/" target="_blank">DiscHeaven on Tumblr</a>: Showcasing various disc artwork.</p>
+
+<p><a href="https://store.steampowered.com/curator/42604691-PlayStation-2-Games/" target="_blank">PS2 Games on Steam</a>: Curating PS2 games that are available on Steam.</p>
+
+<p><a href="music.html">Various Music Projects</a>: Some music I've made.<br></p>
+</article>
+
+<article>
+<h1>Equipment Specs</h1>
+<p>
+2026 MacBook Air 13” / 16GB [M5]<br>
+Motorola Razr 2023 / 8GB<br>
+JVC Flat Headphones<br>
+Lofi One Cassette Player<br>
+Casio G-Shock DW5600BB-1<br>
+Casio F91W-1<br>
+Field Notes Memo Book<br>
+Lochby Pocket Journal Cover<br>
+Pilot G-2 07 Pen<br>
+</p>
+</article>
+
+</columns>
 
 <hr>
 
