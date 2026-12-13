@@ -12,25 +12,64 @@
 <meta name="twitter:card" content="summary_large_image">
     
 <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
-<link rel="stylesheet" href="css/three.css">
+<link rel="stylesheet" href="css/style.css">
     
 <title>mattcolewilson → more</title>
 <meta name="description" content="More stuff.">
+
+<style>
+.hover-title {
+    display: inline;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.hover-image {
+    visibility: hidden;
+}
+
+body:not(.mobile) .hover-title:hover + .hover-image {
+    visibility: visible;
+    pointer-events: none;
+}
+
+.hover-image {
+    display: flex;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    pointer-events: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90vw;
+    height: 90vh;
+	opacity: .2;
+}
+
+.hover-image img {
+	min-height: 70vh;
+    width: auto !important;
+    height: auto !important;
+    margin-bottom: 0;
+}
+</style>
 
 </head>
 
 <body>
 
-<div class="two">
+<columns>
 <article>
-<p><b><a href="index.html" style="text-decoration:none">mattcolewilson.com</a></b> <span class="blink">→ more stuff</span></small>
+<p><b><a href="index.html" style="text-decoration:none">mattcolewilson.com</a></b> <span class="blink">→ in addition</span></small>
 </article>
 
 <article>
 <p class="right"><a href="index.html">work</a> / <a href="about.html">about</a> / <a href="resources.html">resources</a> / <s>more</s> / <a href="links.html">links</a> / <a href="now.html">now</a></p>
 </article>
-
-</div>
+</columns>
 
 <hr>
 
@@ -39,111 +78,39 @@
 
 <hr>
 
-<columns>
-<article>
-<img src="images/fontsinuse.jpg">
-</article>
-    
-<article style="margin-top:auto; margin-bottom:auto;">
-<h1>My Fonts in Use</h1>
-<p>A collection of my fonts being used.</p>
-<p><a href="fontsinuse.html">Check it out</a>.</p>
-</article>
+<div class="hover-title">
+<h2><a href="fontsinuse.html" style="text-decoration:none">My Fonts in Use <span style="float:right;">+</span></a></h2><hr></div>
+<div class="hover-image"><img style="border-radius: 0px;" src="images/diditfirst.gif"></div>
 
-</columns>
+<div class="hover-title">
+<h2><a href="recyclebin.html" style="text-decoration:none">Recycle Bin <span style="float:right;">+</span></a></h2><hr></div>
+<div class="hover-image"><img style="border-radius: 0px;" src="images/pom.png"></div>
 
-<hr>
+<div class="hover-title">
+<h2><a href="3d.html" style="text-decoration:none">3D Models <span style="float:right;">+</span></a></h2><hr></div>
+<div class="hover-image"><img style="border-radius: 0px; image-rendering: pixelated;" src="images/tb.gif"></div>
 
-<columns>
-<article>
-<img src="images/tacobell.gif">
-</article>
-    
-<article style="margin-top:auto; margin-bottom:auto;">
-<h1>3D Models</h1>
-<p>A collection of low-poly models.</p>
-<p><a href="3d.html">Take a look</a>.</p>
-</article>
+<div class="hover-title">
+<h2><a href="albums.html" style="text-decoration:none">Album Recommendations <span style="float:right;">+</span></a></h2><hr></div>
+<div class="hover-image"><img style="border-radius: 0px;" src="albums/Redstar-Wu-by-Genesis-Owusu.avif"></div>
 
-</columns>
+<div class="hover-title">
+<h2><a href="cats.html" style="text-decoration:none">Rex & Arcade <span style="float:right;">+</span></a></h2><hr></div>
+<div class="hover-image"><img style="border-radius: 0px;" src="images/rexarcade.jpg"></div>
 
-<hr>
+<div class="hover-title">
+<h2><a href="music.html" style="text-decoration:none">Music I've Made <span style="float:right;">+</span></a></h2><hr></div>
+<div class="hover-image"><img style="border-radius: 0px;" src="images/griddlekeep.gif"></div>
 
-<columns>
-<article>
-<img src="images/newmusic.jpg">
-</article>
-    
-<article style="margin-top:auto; margin-bottom:auto;">
-<h1>Music Recommendations</h1>
-<p>A few new(ish) albums that I recommend.</p>
-<p><a href="albums.html">Look and listen</a>.</p>
-</article>
+<div class="hover-title">
+<h2><a href="posters.html" style="text-decoration:none">Print-Your-Own Posters <span style="float:right;">+</span></a></h2><hr></div>
+<div class="hover-image"><img style="border-radius: 0px;" src="images/poster-psone.png"></div>
 
-</columns>
-
-<hr>
+<div class="hover-title">
+<h2><a href="tapes.html" style="text-decoration:none">Cassette Collection <span style="float:right;">+</span></a></h2><hr></div>
+<div class="hover-image"><img style="border-radius: 0px; image-rendering: pixelated;" src="images/highway61.gif"></div>
 
 <columns>
-<article>
-<img src="images/cats.png">
-</article>
-    
-<article style="margin-top:auto; margin-bottom:auto;">
-<h1>Cats</h1>
-<p>A page about my cats.</p>
-<p><a href="cats.html">Two of them</a>.</p>
-</article>
-
-</columns>
-
-<hr>
-
-<columns>
-<article>
-<img src="images/keys.png">
-</article>
-    
-<article style="margin-top:auto; margin-bottom:auto;">
-<h1>Music</h1>
-<p>Some music that I've made.</p>
-<p><a href="music.html">Have a listen</a>.</p>
-</article>
-</columns>
-
-<hr>
-
-<columns>
-<article>
-<img src="images/posters.png">
-</article>
-    
-<article style="margin-top:auto; margin-bottom:auto;">
-<h1>Posters</h1>
-<p>Various posters available for download.</p>
-<p><a href="posters.html">Print your own</a>.</p>
-</article>
-
-</columns>
-
-<hr>
-
-<columns>
-<article>
-<img src="images/tapes.png">
-</article>
-    
-<article style="margin-top:auto; margin-bottom:auto;">
-<h1>Cassette Tapes</h1>
-<p>A page showcasing my tape collection.</p>
-<p><img style="width:20px;" src="images/under-construction.gif"> <a href="tapes.html">Under construction</a>.</p>
-</article>
-
-</columns>
-
-<hr>
-
-<div class="two">
 <article>
 <p><a href="#">Back to top ⤴</a><br>Made by human labor. © 2026 All Rights Reserved</p>
 </article>
@@ -151,7 +118,7 @@
 <article>
 <div class="logo"><img src="images/logo.svg" width="70px"></div>
 </article>
-</div>
+</columns>
 
 </body>
 
