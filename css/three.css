@@ -16,6 +16,15 @@ columns {
   gap: 10px 3%;
 }
 
+.four {
+  width: 100%; 
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px 20px;
+}
+
+.button {width: 88px; border-radius: 0px;}
+
 * {font-family: sans-serif; line-height: 1.4;}
 a {color: var(--text);}
 
@@ -117,11 +126,13 @@ body{
 
 @media (max-width: 1200px) {
 columns {grid-template-columns: 1fr 1fr;}
+.four {grid-template-columns: 1fr 1fr;}
 }
 
 @media (max-width: 800px) {
 columns {grid-template-columns: 1fr;}
 .two {grid-template-columns: 1fr;}
+.four {grid-template-columns: 1fr;}
 .right {text-align: left;}
 div.logo {margin-left: 0;}
 }
